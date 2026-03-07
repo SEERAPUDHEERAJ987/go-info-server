@@ -16,9 +16,7 @@ type healthResponse struct {
 }
 
 func main() {
-	email := os.Getenv("EMAIL")
-	if email == "" {
-		email = "test@gmail.com"
+	email:="seerapushivadheerajreddy@gmail.com"
 	}
 
 	mux := http.NewServeMux()
