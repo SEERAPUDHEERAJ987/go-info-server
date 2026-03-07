@@ -13,7 +13,6 @@ WORKDIR /app
 
 COPY --from=builder /out/server /app/server
 
-ENV EMAIL=seerapushivadheerajreddy@gmail.com
 EXPOSE 8080
 
 ENTRYPOINT ["/app/server"]
